@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- 纯本地应用，无任何网络权限 -->
+
+    <application
+        android:name=".BadmintonApp"
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BadmintonScore"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.BadmintonScore">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".MatchSetupActivity"
+            android:exported="false"
+            android:theme="@style/Theme.BadmintonScore" />
+
+        <activity
+            android:name=".LiveScoreActivity"
+            android:exported="false"
+            android:screenOrientation="landscape"
+            android:theme="@style/Theme.BadmintonScore" />
+
+        <activity
+            android:name=".PostMatchEntryActivity"
+            android:exported="false"
+            android:theme="@style/Theme.BadmintonScore" />
+
+        <activity
+            android:name=".MatchDetailActivity"
+            android:exported="false"
+            android:theme="@style/Theme.BadmintonScore" />
+
+        <activity
+            android:name=".PlayerManageActivity"
+            android:exported="false"
+            android:theme="@style/Theme.BadmintonScore" />
+
+    </application>
+</manifest>

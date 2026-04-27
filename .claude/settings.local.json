@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew build *)",
+      "Bash(curl *)",
+      "Bash(chmod +x gradlew)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
